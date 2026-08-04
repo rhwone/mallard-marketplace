@@ -1,6 +1,6 @@
 [source]
 repo     = "rhwone/mallard-discworld-vaulttracker"
-ref      = "v0.1.0"
+ref      = "v0.1.1"
 build    = "zip -qr vaulttracker.mallardx plugin.toml src ui README.md"
 artifact = "vaulttracker.mallardx"
 
